@@ -7,3 +7,7 @@ class Profile(models.Model):
     roll=models.IntegerField()
     semester=models.IntegerField()
     age=models.IntegerField(default=0)
+    def __str__(self):
+        return str(self.roll)
+
+
