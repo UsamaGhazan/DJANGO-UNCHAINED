@@ -2,5 +2,5 @@ from django.urls import path
 from . import views
 # URLConf
 urlpatterns=[
-    path('getAllStudents',views.all_students),
+    path('getAllStudents/<int:student_id>',views.all_students),
 ]
